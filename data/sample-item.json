@@ -5,32 +5,36 @@
  "position": "left",
  "xpath": "/html[1]/body[1]/div[3]/div[1]/div[12]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/product-viewer-group[1]/div[1]/div[1]/div[1]/div[1]/ul[1]/div[1]/li[1]",
  "domain": null,
- "title": "Sealed Boxed Samsung Galaxy A8s 128gb (blue) Unlocked",
+ "title": "Galaxy S24 Samsung",
  "description": null,
  "url": null,
- "shopping_url": "https://google.co.uk/search?ibp=oshop&q=Apple+iPhone+16+128GB&prds=headlineOfferDocid:4606621117119587863,pvo:3,pvt:hg&hl=en&gl=GB",
+ "shopping_url": "https://google.co.uk/search?ibp=oshop&q=Apple+iPhone+16+Pro+256GB&prds=gpcid:6689464602381781978,rds:PC_6689464602381781978%7CPROD_PC_6689464602381781978,headlineOfferDocid:11511964699825887362,catalogid:6210383258889103987,pvo:3,pvt:hg&hl=en&gl=GB",
  "tags": null,
- "price": 115,
+ "price": 350,
  "price_multiplier": null,
  "old_price": null,
  "currency": "GBP",
- "product_id": null,
- "data_docid": "4606621117119587863",
- "seller": "eBay - olumajek",
- "snippet": null,
+ "product_id": "6210383258889103987",
+ "data_docid": "11511964699825887362",
+ "seller": "eBay",
+ "snippet": "& more",
  "additional_specifications": null,
  "reviews_count": null,
  "is_best_match": false,
- "product_rating": null,
+ "product_rating": {
+  "type": "rating_element",
+  "position": "left",
+  "rating_type": "Max5",
+  "value": 2.6,
+  "votes_count": 31000,
+  "rating_max": 5
+ },
  "shop_rating": null,
  "product_images": [
-  "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSDmnakCug3AuwP91ILyvryCREfu0IO3LTUwrlat4fecJQ4-cFxIVisq-dtA9wb_urIC-q5kCj7jnznytCNbL4ypOPHXzh2N7r_gywPsD5B"
+  "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRnfsY-I5MSa1nDLmPI9z8wXHiSs3Pv9SlfFuhDHtpKYUjvAnFtvB6XBAleM28Vco8kg8e3K9GXv2dW0vLDZozLgEXpWUDPkGQLp3bqsnepqqdDdYvEKq9_Nrg"
  ],
  "shop_ad_aclk": null,
- "gid": null,
- "delivery_info": {
-  "delivery_message": "Free delivery",
-  "delivery_price": null
- },
+ "gid": "6689464602381781978",
+ "delivery_info": null,
  "stores_count_info": null
 }
