@@ -21,14 +21,7 @@
  "additional_specifications": null,
  "reviews_count": null,
  "is_best_match": false,
- "product_rating": {
-  "type": "rating_element",
-  "position": "left",
-  "rating_type": "Max5",
-  "value": 4.5,
-  "votes_count": 18000,
-  "rating_max": 5
- },
+ "product_rating": null,
  "shop_rating": null,
  "product_images": [
   "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS6QL4J7Beds-Hc1RDbGFqTFo105saHQRn3lKJ5pOVLDdmmyLY4egUohCBBsYOWiP5qeUqYkceq5Z7x30Zx9CGmYNE6qaBDVDJAJP6KuSNiXdOnqxweBaHp"
